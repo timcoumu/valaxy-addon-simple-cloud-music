@@ -1,0 +1,14 @@
+{
+  "name": "valaxy-addon-simple-cloud-music",
+  "version": "0.0.1",
+  "packageManager": "pnpm@12.5.1",
+  "description": "简单的网易云播放器支持，来自网易云官方iframe",
+  "repository": "https://github.com/timcoumu/valaxy-addon-simple-cloud-music",
+  "keywords": [
+    "valaxy",
+    "addon",
+    "music"
+  ],
+  "main": "index.ts",
+  "global":true
+}
