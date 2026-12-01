@@ -1,6 +1,6 @@
 # valaxy-addon-simple-cloud-music
 
-一个 Valaxy 全站音乐播放器插件：基于网易云音乐官方 outchain iframe，固定在页面左下角，默认收起成一个小按钮，点击展开；切换页面不会中断播放。
+一个 Valaxy 全站音乐播放器插件：由于网易云音乐官方 outchain iframe，无需自建后端，固定在页面左下角，默认收起成一个小按钮，点击展开；切换页面不会中断播放。
 
 ## 特性
 
@@ -76,6 +76,9 @@ valaxy-addon-simple-cloud-music/
 
 - `type` 与 `id` 不匹配（最常见）；
 - 该歌曲 / 专辑 / 歌单存在版权或地区限制，官方 iframe 同样播不了。
+
+**插件兼容性**
+- 当[valaxy-addon-meting](https://valaxy.site/zh/addons/official/meting)和此插件都固定在左下角时，meting 的封面可能会挡住这个插件的展开按钮。在我们的测试中，使用 meting 的 inline 模式是正常的。
 
 ## License
 
