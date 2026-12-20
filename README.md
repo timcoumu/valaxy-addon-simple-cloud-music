@@ -82,4 +82,4 @@ valaxy-addon-simple-cloud-music/
 
 ## License
 
-MIT
+[MIT](./LICENSE)
